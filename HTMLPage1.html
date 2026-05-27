@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김민서의 개인 홈페이지 — 추천 영상</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* responsive 16:9 YouTube iframe */
+        .youtube-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; }
+        .youtube-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .video-fallback { margin-top: 8px; font-size: 0.95rem; }
+    </style>
+</head>
+<body>
+    <!-- 헤더 -->
+    <header class="header">
+        <h1 class="title">안녕하세용ฅˆ‧⩊‧ˆฅ</h1>
+        <p class="subtitle">민서 개인 홈페이지</p>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="container">
+        <!-- 프로필 사진 섹션 -->
+        <section class="profile-section">
+            <img src="profile.jpg" alt="개인 프로필 사진" class="profile-image">
+            <p class="welcome-text">반갑습니다!</p>
+        </section>
+
+        <!-- 개인 소개 테이블 -->
+        <section class="intro-section">
+            <h2 class="section-title">개인 소개</h2>
+            <table class="intro-table">
+                <tr>
+                    <td class="table-label">이름</td>
+                    <td class="table-content">김민서</td>
+                </tr>
+                <tr>
+                    <td class="table-label">직업</td>
+                    <td class="table-content">학생 (부산경상대)</td>
+                </tr>
+                <tr>
+                    <td class="table-label">관심사</td>
+                    <td class="table-content"><i>일본어, 게임, 화장품 등</i></td>
+                </tr>
+                <tr>
+                    <td class="table-label">목표</td>
+                    <td class="table-content">자격증 와다닥 따고 취업하기</td>
+                </tr>
+                <tr>
+                    <td class="table-label">좌우명</td>
+                    <td class="table-content"><i>진실은 언제나 하나</i></td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- 소개 텍스트 -->
+        <section class="description-section">
+            <h3 class="description-title">더 자세한 개인 소개</h3>
+            <p class="description-text">
+                저는 현재 부산경상대에서 관광일어를 전공하고 있는 1학년 학생입니다. JLPT N2를 공부하고 있으며,
+                <span class="highlight-blue">1급 자격증</span>과
+                <span class="highlight-pink">토익 고득점</span>을 목표로 하고 있습니다.
+            </p>
+        </section>
+
+                <!-- YouTube 영상 섹션 (추가 점수) -->
+        <section class="youtube-section">
+            <h3 class="youtube-title">제가 좋아하는 영상</h3>
+            <div class="youtube-container">
+                <iframe width="560" height="315" 
+                    src="https://www.youtube.com/embed/jNQXAC9IVRw" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="video-description">Me at the zoo - YouTube의 첫 번째 영상</p>
+        </section>
+    </main>
+
+    <!-- 검색 엔진 링크 (하단) -->
+    <footer class="footer">
+        <h3>검색 엔진으로 이동하기</h3>
+        <div class="search-engines">
+            <a href="https://www.naver.com" target="_blank" class="search-link">
+                <img src="https://www.naver.com/favicon.ico" alt="Naver" class="search-icon">
+                <span>Naver</span>
+            </a>
+            <a href="https://www.google.com" target="_blank" class="search-link">
+                <img src="https://www.google.com/favicon.ico" alt="Google" class="search-icon">
+                <span>Google</span>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" class="search-link">
+                <img src="https://www.youtube.com/favicon.ico" alt="youtube" class="search-icon">
+                <span>youtube</span>
+            </a>
+        </div>
+        <p class="footer-text">© 2026 KMS0317 개인 홈페이지. 모든 권리 보유.</p>
+    </footer>
+</body>
+</html>
